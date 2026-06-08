@@ -4,7 +4,6 @@ Course: Tzur
 Date: 08/06/2026
 '''
 
-
 import pyautogui
 
 def draw_square_on_Painter(distance: int) -> None:
@@ -33,10 +32,6 @@ def draw_square_on_Painter(distance: int) -> None:
     pyautogui.drag(0, -distance, duration=0.5)
     pyautogui.drag(distance, 0, duration=0.5)
 
-
-# Press the green button in the gutter to run the script.
 if __name__ == '__main__':
     distance = 200
     draw_square_on_Painter(distance)
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
